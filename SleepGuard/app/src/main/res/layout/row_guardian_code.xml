@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/bg_card"
+    android:padding="16dp"
+    android:layout_marginBottom="12dp">
+
+    <TextView
+        android:id="@+id/tvRowName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="监护人"
+        android:textColor="@color/text_main"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="8dp">
+
+        <EditText
+            android:id="@+id/etRowCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="6位口令"
+            android:inputType="number"
+            android:maxLength="6"
+            android:textColor="@color/text_main"
+            android:textColorHint="@color/text_sub" />
+
+        <Button
+            android:id="@+id/btnRowVerify"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="@string/unlock_verify" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/tvRowStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="待验证"
+        android:textColor="@color/text_sub"
+        android:textSize="13sp" />
+</LinearLayout>

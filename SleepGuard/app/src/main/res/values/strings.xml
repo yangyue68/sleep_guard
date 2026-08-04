@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">睡眠守护</string>
+
+    <string name="nav_status">状态</string>
+    <string name="nav_guard">守护</string>
+    <string name="nav_stats">统计</string>
+    <string name="nav_settings">设置</string>
+
+    <string name="lock_title">现在是睡眠时间</string>
+    <string name="lock_default_msg" formatted="false">优质的睡眠可以治疗90%的疾病，\n可以提升80%的生活质量，\n可以提高70%的工作效率，\n可以改善60%失败的人际关系。\n你可以掌控你的睡眠，也可以掌控你的人生！</string>
+    <string name="lock_btn_dial">接打电话</string>
+    <string name="lock_btn_sms">发短信</string>
+    <string name="lock_btn_camera">打开相机</string>
+    <string name="lock_btn_unlock">紧急解锁</string>
+    <string name="lock_btn_guard_codes">动态码管理</string>
+    <string name="lock_btn_mindfulness">正念冥想</string>
+    <string name="lock_btn_torch_on">打开手电筒</string>
+    <string name="lock_btn_torch_off">关闭手电筒</string>
+    <string name="lock_hint">锁定期间仅可使用电话、短信、相机、动态码等必要功能</string>
+
+    <string name="unlock_title">紧急解锁</string>
+    <string name="unlock_empty">尚未绑定监护人，无法紧急解锁。\n请坚持到早晨，或在非锁定时段于"设置"中绑定监护人。</string>
+    <string name="unlock_cancel">取消</string>
+    <string name="unlock_verify">验证</string>
+
+    <string name="noti_channel_name">守护服务</string>
+    <string name="noti_text_running">睡眠守护运行中</string>
+    <string name="noti_text_locking">锁定中，安心睡觉</string>
+</resources>
